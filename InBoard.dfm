@@ -1,7 +1,7 @@
 object DCView: TDCView
   Left = 120
   Top = 90
-  Caption = 'Copper DC  |  In AD  0.4.0'
+  Caption = 'Copper DC  |  In AD  0.4.2'
   ClientHeight = 565
   ClientWidth = 840
   Position = poScreenCenter
